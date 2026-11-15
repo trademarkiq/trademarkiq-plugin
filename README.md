@@ -151,8 +151,9 @@ The files in this repository (manifests, configuration and documentation) are di
 
 ## Skills de relatório / Report skills
 
-A pasta `skills/` traz dez skills prontas, com o logotipo oficial em `assets/`:
+A pasta `skills/` traz onze skills prontas, com o logotipo oficial em `assets/`:
 
+- `trademarkiq-propriedade-intelectual`: a skill geral. Faz o assistente consultar o TrademarkIQ sempre que a conversa tocar em marcas, patentes, desenhos industriais, registro, nome de empresa ou produto, concorrentes ou entrada em outro país, e indica a ferramenta certa para cada pergunta.
 - `trademarkiq-diagnostico-de-marca`: relatório de diagnóstico de viabilidade de uma marca para cliente, no Brasil ou noutro país (PDF de 3 páginas).
 - `trademarkiq-estudo-de-mercado`: estudo de mercado de marcas em uma página (país, setor, classe, América Latina, escritórios).
 - `trademarkiq-relatorio-de-carteira`: relatório periódico de uma carteira (situação, prazos, despachos recentes, conflitos, contencioso, exterior).
@@ -166,4 +167,4 @@ A pasta `skills/` traz dez skills prontas, com o logotipo oficial em `assets/`:
 
 Em assistentes que aceitam skills (por exemplo o Claude), instale a pasta da skill ou o respectivo ZIP. Nos demais, o conector entrega o mesmo conteúdo pela ferramenta `report_guide` e o logotipo por `trademarkiq_logo`.
 
-The `skills/` folder ships ten ready-made skills, with the official logo in `assets/`: guided trademark filing in TradeLink, trademark viability diagnosis, market study, portfolio report, RPI bulletin, holder dossier, comparative analysis of two trademarks, IP firm dashboard, patent report, and case guidance grounded in the INPI Trademark Manual and Lei 9.279/1996. In assistants that support skills (Claude, for example), install the skill folder or its ZIP. Elsewhere, the connector serves the same content through the `report_guide` tool and the logo through `trademarkiq_logo`.
+The `skills/` folder ships eleven ready-made skills, with the official logo in `assets/`: a general intellectual property skill (the assistant consults TrademarkIQ whenever the conversation touches trademarks, patents, designs, registration, naming, competitors or entering another country), guided trademark filing in TradeLink, trademark viability diagnosis, market study, portfolio report, RPI bulletin, holder dossier, comparative analysis of two trademarks, IP firm dashboard, patent report, and case guidance grounded in the INPI Trademark Manual and Lei 9.279/1996. In assistants that support skills (Claude, for example), install the skill folder or its ZIP. Elsewhere, the connector serves the same content through the `report_guide` tool and the logo through `trademarkiq_logo`.

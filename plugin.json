@@ -16,7 +16,14 @@
     "colidência",
     "international trademarks",
     "Madrid",
-    "trademark search"
+    "trademark search",
+    "patentes",
+    "desenhos industriais",
+    "patents",
+    "industrial designs",
+    "trademarks",
+    "intellectual property",
+    "brand name availability"
   ],
   "extensions": {
     "com.openai": {
