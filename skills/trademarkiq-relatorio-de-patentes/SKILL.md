@@ -14,18 +14,18 @@ Se o foco é uma empresa (nome ou CNPJ) ou uma tecnologia (descrição em uma ou
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
 Carteira de uma empresa:
-1. `patentes_empresa` (CNPJ ou nome): os pedidos e patentes, por situação.
-2. `detalhes_patente` nos relevantes: título, datas, classificação, inventores, depositante, procurador, situação e despachos.
-3. `texto_patente` nos principais: resumo e reivindicações. O que a patente protege é o que as reivindicações dizem, não o título.
+1. `company_patents` (CNPJ ou nome): os pedidos e patentes, por situação.
+2. `patent_details` nos relevantes: título, datas, classificação, inventores, depositante, procurador, situação e despachos.
+3. `patent_text` nos principais: resumo e reivindicações. O que a patente protege é o que as reivindicações dizem, não o título.
 
 Levantamento de uma tecnologia:
-1. `buscar_patentes` com termos técnicos e sinônimos; repita com 2 ou 3 formulações diferentes.
-2. `detalhes_patente` e `texto_patente` nos resultados próximos.
-3. Exterior: `buscar_patentes_internacional` e `patente_internacional` (publicações WO, EP, US, CN, JP e outras).
+1. `search_patents` com termos técnicos e sinônimos; repita com 2 ou 3 formulações diferentes.
+2. `patent_details` e `patent_text` nos resultados próximos.
+3. Exterior: `search_patents_international` e `patent_international` (publicações WO, EP, US, CN, JP e outras).
 
-Desenhos industriais ligados ao produto: `buscar_desenhos`, `detalhes_desenho`, `desenhos_titular`. Litígios: `buscar_processos_pi`.
+Desenhos industriais ligados ao produto: `search_designs`, `design_details`, `designs_by_holder`. Litígios: `search_ip_cases`.
 
-Fundamento: antes de explicar uma etapa, um prazo ou uma medida (pedido de exame, exigência, anuidade, restauração, recurso, nulidade), chame `manual_e_legislacao` com `materia` = `patentes` (ou `desenhos`, para desenho industrial) e palavras-chave curtas ("exame técnico", "anuidade", "restauração", "quinquênio"), ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do manual do INPI, com a edição, e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória.
+Fundamento: antes de explicar uma etapa, um prazo ou uma medida (pedido de exame, exigência, anuidade, restauração, recurso, nulidade), chame `manual_and_law` com `subject` = `patents` (ou `designs`, para desenho industrial) e palavras-chave curtas ("exame técnico", "anuidade", "restauração", "quinquênio"), ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do manual do INPI, com a edição, e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória.
 
 ## 3. Formato (PDF, 3 páginas)
 
@@ -39,7 +39,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.
@@ -49,7 +49,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 8. Patente arquivada, extinta ou indeferida é uma situação publicada pelo INPI; não conclua que a tecnologia é livre para uso. Membro de família na Europa ou em outro país é um pedido lá, não proteção em vigor.
 9. Levantamento de tecnologia não é busca exaustiva nem parecer de patenteabilidade ou de liberdade de operação: o relatório diz quais termos foram buscados e que a conclusão cabe a um especialista em patentes.
 10. Descreva o alcance com as palavras das reivindicações; não amplie nem interprete além do texto.
-11. Prazos e etapas só entram no relatório com a base devolvida por `manual_e_legislacao`. O manual disponível é o Manual Básico de Patentes do INPI: para pontos que ele não cobre (diretrizes de exame por área técnica, por exemplo), diga que não está disponível.
+11. Prazos e etapas só entram no relatório com a base devolvida por `manual_and_law`. O manual disponível é o Manual Básico de Patentes do INPI: para pontos que ele não cobre (diretrizes de exame por área técnica, por exemplo), diga que não está disponível.
 
 ## 5. Construção
 

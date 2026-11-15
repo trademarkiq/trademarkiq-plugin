@@ -13,15 +13,15 @@ De quem é a carteira (a conta inteira, um titular ou um cliente do escritório)
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-1. `resumo_portfolio`: totais, situação e vencimentos próximos. Dá os números de abertura.
-2. `meu_portfolio`: a lista das marcas (filtre por titular ou situação; pagine até cobrir o recorte ou diga quantas ficaram de fora).
-3. `vencimentos_portfolio` e `criticos_portfolio`: vigências, prazo ordinário e suplementar de prorrogação, oposições a apresentar e prazos de contencioso na janela.
-4. `eventos_portfolio`: despachos e mudanças do período. Para o detalhe de um processo, `detalhes_marca`.
-5. `colidencias_ultima_rpi`: marcas de terceiros publicadas que colidem com a carteira.
-6. Conta de empresa ou de escritório: `carteira_conflitos`, `carteira_ameacas`, `carteira_judicial`, `carteira_internacional`, `carteira_historico` e, para o escritório, `carteira_clientes` e `carteira_representantes`. Quando houver patentes, desenhos, contratos ou software na conta: `patentes_empresa`, `carteira_desenhos`, `carteira_contratos`, `carteira_software`.
-7. `contencioso_portfolio` quando a conta tiver o dossiê de contencioso.
+1. `portfolio_summary`: totais, situação e vencimentos próximos. Dá os números de abertura.
+2. `my_portfolio`: a lista das marcas (filtre por titular ou situação; pagine até cobrir o recorte ou diga quantas ficaram de fora).
+3. `portfolio_deadlines` e `portfolio_critical`: vigências, prazo ordinário e suplementar de prorrogação, oposições a apresentar e prazos de contencioso na janela.
+4. `portfolio_events`: despachos e mudanças do período. Para o detalhe de um processo, `trademark_details`.
+5. `latest_rpi_collisions`: marcas de terceiros publicadas que colidem com a carteira.
+6. Conta de empresa ou de escritório: `account_conflicts`, `account_threats`, `account_litigation`, `account_international`, `account_history` e, para o escritório, `account_clients` e `account_representatives`. Quando houver patentes, desenhos, contratos ou software na conta: `company_patents`, `account_designs`, `account_contracts`, `account_software`.
+7. `portfolio_disputes` quando a conta tiver o dossiê de contencioso.
 
-Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_e_legislacao` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
+Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_and_law` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
 
 ## 3. Formato (PDF, 3 a 5 páginas)
 
@@ -37,7 +37,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.

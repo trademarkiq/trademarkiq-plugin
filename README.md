@@ -40,21 +40,21 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 
 ### Ferramentas
 
-- **Sua conta:** `minha_conta` (plano, ferramentas disponíveis e consultas restantes hoje, no seu idioma)
-- **Logotipo para relatórios:** `logo_trademarkiq` (logotipo oficial do TrademarkIQ, versões para fundo claro, fundo escuro e ícone)
-- **Guia de relatório:** `guia_de_relatorio` (como montar o diagnóstico de marca para cliente ou o estudo de mercado: perguntas, ferramentas, formato e regras)
-- **Registro guiado (TradeLink):** `tradelink_registro_guiado` (abre e conduz o caso no seu TradeLink; requer TradeLink no plano)
-- **Busca e registro:** `buscar_marcas`, `detalhes_marca`, `obter_logo`, `classificar_atividade`, `classes_de_nice`, `presenca_digital`, `manual_e_legislacao`
-- **Desenhos industriais:** `buscar_desenhos`, `detalhes_desenho`, `desenhos_titular`
-- **Patentes:** `buscar_patentes`, `detalhes_patente`, `texto_patente`, `patentes_empresa`, `buscar_patentes_internacional`, `patente_internacional` (internacionais no plano Enterprise)
-- **Risco e viabilidade:** `analisar_colidencia`, `diagnostico_viabilidade`
-- **Internacional:** `analise_internacional`, `mercado_por_pais`, `atualizacao_por_pais`, `origem_depositos_brasil`, `ranking_procuradores`, `relacoes_internacionais`
-- **Mercado e índice TIQ:** `consultar_indice_tiq`, `valores_de_dimensao`, `ranking_tiq`, `relatorio_de_mercado`
-- **RPI:** `rpi_edicoes`, `rpi_resumo`, `rpi_despachos`
-- **Judicial e jurisprudência:** `buscar_processos_pi`, `processo_pi`, `estatisticas_juris`, `jurisprudencia_pi`
-- **Carteira de Empresa e escritório (a carteira inteira):** `carteira_representantes`, `carteira_clientes`, `carteira_historico`, `carteira_financeiro`, `carteira_desenhos`, `carteira_contratos`, `carteira_software`, `carteira_conflitos`, `carteira_ameacas`, `carteira_internacional`, `carteira_judicial`
-- **Negócio do escritório (CRM ligado à conta):** `crm_resumo`, `crm_funil`, `crm_servicos`, `crm_equipe`, `crm_oportunidades`
-- **Carteira da conta conectada:** `meu_portfolio`, `resumo_portfolio`, `eventos_portfolio`, `criticos_portfolio`, `vencimentos_portfolio`, `colidencias_ultima_rpi`, `contencioso_portfolio`
+- **Sua conta:** `my_account` (plano, ferramentas disponíveis e consultas restantes hoje, no seu idioma)
+- **Logotipo para relatórios:** `trademarkiq_logo` (logotipo oficial do TrademarkIQ, versões para fundo claro, fundo escuro e ícone)
+- **Guia de relatório:** `report_guide` (como montar o diagnóstico de marca para cliente ou o estudo de mercado: perguntas, ferramentas, formato e regras)
+- **Registro guiado (TradeLink):** `tradelink_guided_filing` (abre e conduz o caso no seu TradeLink; requer TradeLink no plano)
+- **Busca e registro:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
+- **Desenhos industriais:** `search_designs`, `design_details`, `designs_by_holder`
+- **Patentes:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (internacionais no plano Enterprise)
+- **Risco e viabilidade:** `analyze_collision`, `viability_diagnosis`
+- **Internacional:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `international_relations`
+- **Mercado e índice TIQ:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
+- **RPI:** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
+- **Judicial e jurisprudência:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`
+- **Carteira de Empresa e escritório (a carteira inteira):** `account_representatives`, `account_clients`, `account_history`, `account_financials`, `account_designs`, `account_contracts`, `account_software`, `account_conflicts`, `account_threats`, `account_international`, `account_litigation`
+- **Negócio do escritório (CRM ligado à conta):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`
+- **Carteira da conta conectada:** `my_portfolio`, `portfolio_summary`, `portfolio_events`, `portfolio_critical`, `portfolio_deadlines`, `latest_rpi_collisions`, `portfolio_disputes`
 
 ### Aviso
 
@@ -93,21 +93,21 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 
 ### Tools
 
-- **Your account:** `minha_conta` (plan, available tools and calls left today, in your language)
-- **Logo for reports:** `logo_trademarkiq` (official TrademarkIQ logo, light-background, dark-background and icon versions)
-- **Report guide:** `guia_de_relatorio` (how to build the trademark diagnosis for a client or the market study: questions, tools, layout and rules)
-- **Guided filing (TradeLink):** `tradelink_registro_guiado` (opens and runs the case in your TradeLink; requires TradeLink in the plan)
-- **Search and registration:** `buscar_marcas`, `detalhes_marca`, `obter_logo`, `classificar_atividade`, `classes_de_nice`, `presenca_digital`, `manual_e_legislacao`
-- **Industrial designs:** `buscar_desenhos`, `detalhes_desenho`, `desenhos_titular`
-- **Patents:** `buscar_patentes`, `detalhes_patente`, `texto_patente`, `patentes_empresa`, `buscar_patentes_internacional`, `patente_internacional` (international ones on the Enterprise plan)
-- **Risk and viability:** `analisar_colidencia`, `diagnostico_viabilidade`
-- **International:** `analise_internacional`, `mercado_por_pais`, `atualizacao_por_pais`, `origem_depositos_brasil`, `ranking_procuradores`, `relacoes_internacionais`
-- **Market and TIQ index:** `consultar_indice_tiq`, `valores_de_dimensao`, `ranking_tiq`, `relatorio_de_mercado`
-- **Gazette (RPI):** `rpi_edicoes`, `rpi_resumo`, `rpi_despachos`
-- **Court cases and case law:** `buscar_processos_pi`, `processo_pi`, `estatisticas_juris`, `jurisprudencia_pi`
-- **Company and firm portfolio (the whole portfolio):** `carteira_representantes`, `carteira_clientes`, `carteira_historico`, `carteira_financeiro`, `carteira_desenhos`, `carteira_contratos`, `carteira_software`, `carteira_conflitos`, `carteira_ameacas`, `carteira_internacional`, `carteira_judicial`
-- **Firm business (CRM linked to the account):** `crm_resumo`, `crm_funil`, `crm_servicos`, `crm_equipe`, `crm_oportunidades`
-- **Connected account's portfolio:** `meu_portfolio`, `resumo_portfolio`, `eventos_portfolio`, `criticos_portfolio`, `vencimentos_portfolio`, `colidencias_ultima_rpi`, `contencioso_portfolio`
+- **Your account:** `my_account` (plan, available tools and calls left today, in your language)
+- **Logo for reports:** `trademarkiq_logo` (official TrademarkIQ logo, light-background, dark-background and icon versions)
+- **Report guide:** `report_guide` (how to build the trademark diagnosis for a client or the market study: questions, tools, layout and rules)
+- **Guided filing (TradeLink):** `tradelink_guided_filing` (opens and runs the case in your TradeLink; requires TradeLink in the plan)
+- **Search and registration:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
+- **Industrial designs:** `search_designs`, `design_details`, `designs_by_holder`
+- **Patents:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (international ones on the Enterprise plan)
+- **Risk and viability:** `analyze_collision`, `viability_diagnosis`
+- **International:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `international_relations`
+- **Market and TIQ index:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
+- **Gazette (RPI):** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
+- **Court cases and case law:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`
+- **Company and firm portfolio (the whole portfolio):** `account_representatives`, `account_clients`, `account_history`, `account_financials`, `account_designs`, `account_contracts`, `account_software`, `account_conflicts`, `account_threats`, `account_international`, `account_litigation`
+- **Firm business (CRM linked to the account):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`
+- **Connected account's portfolio:** `my_portfolio`, `portfolio_summary`, `portfolio_events`, `portfolio_critical`, `portfolio_deadlines`, `latest_rpi_collisions`, `portfolio_disputes`
 
 Tool names are in Portuguese; the assistant answers in your language.
 
@@ -164,6 +164,6 @@ A pasta `skills/` traz dez skills prontas, com o logotipo oficial em `assets/`:
 - `trademarkiq-orientacao-de-processo`: onde o processo está, o que o despacho significa, o prazo e os caminhos, com base no Manual de Marcas do INPI e na Lei 9.279/1996.
 - `trademarkiq-registro-guiado`: conduz o registro guiado de marca no TradeLink, etapa por etapa, até o relatório, e entrega o link do portal do cliente, o PIN e o QR para compartilhar.
 
-Em assistentes que aceitam skills (por exemplo o Claude), instale a pasta da skill ou o respectivo ZIP. Nos demais, o conector entrega o mesmo conteúdo pela ferramenta `guia_de_relatorio` e o logotipo por `logo_trademarkiq`.
+Em assistentes que aceitam skills (por exemplo o Claude), instale a pasta da skill ou o respectivo ZIP. Nos demais, o conector entrega o mesmo conteúdo pela ferramenta `report_guide` e o logotipo por `trademarkiq_logo`.
 
-The `skills/` folder ships ten ready-made skills, with the official logo in `assets/`: guided trademark filing in TradeLink, trademark viability diagnosis, market study, portfolio report, RPI bulletin, holder dossier, comparative analysis of two trademarks, IP firm dashboard, patent report, and case guidance grounded in the INPI Trademark Manual and Lei 9.279/1996. In assistants that support skills (Claude, for example), install the skill folder or its ZIP. Elsewhere, the connector serves the same content through the `guia_de_relatorio` tool and the logo through `logo_trademarkiq`.
+The `skills/` folder ships ten ready-made skills, with the official logo in `assets/`: guided trademark filing in TradeLink, trademark viability diagnosis, market study, portfolio report, RPI bulletin, holder dossier, comparative analysis of two trademarks, IP firm dashboard, patent report, and case guidance grounded in the INPI Trademark Manual and Lei 9.279/1996. In assistants that support skills (Claude, for example), install the skill folder or its ZIP. Elsewhere, the connector serves the same content through the `report_guide` tool and the logo through `trademarkiq_logo`.

@@ -26,8 +26,8 @@ Visual: fundo #f4f5f8; azul #2f5faa; cinza #b9c2d6; dourado #c28a2d; navy #1b3a6
 
 ## 3. Dados: sempre pelas ferramentas do TrademarkIQ
 
-- `mercado_por_pais`: série mensal, soma dos últimos 12 meses, variação, acumulado do ano e classes de qualquer escritório nacional; sem país, a matriz de todos. Leia os avisos de cobertura e omita ou sinalize os países afetados.
-- Brasil em detalhe: `consultar_indice_tiq`, `ranking_tiq`, `relatorio_de_mercado`; procuradores em `ranking_procuradores`; relações entre escritórios do Brasil e do exterior em `relacoes_internacionais`.
+- `market_by_country`: série mensal, soma dos últimos 12 meses, variação, acumulado do ano e classes de qualquer escritório nacional; sem país, a matriz de todos. Leia os avisos de cobertura e omita ou sinalize os países afetados.
+- Brasil em detalhe: `query_tiq_index`, `tiq_ranking`, `market_report`; procuradores em `attorney_ranking`; relações entre escritórios do Brasil e do exterior em `international_relations`.
 - Prefira a soma móvel dos últimos 12 meses completos a comparações de ano fechado. No ano em curso, compare o acumulado com o mesmo período do ano anterior, nunca o ano parcial com um ano fechado.
 - O último mês publicado costuma estar incompleto: use o último mês completo, ou estime e diga que estimou. Ao comparar países, informe o mês de referência de cada um.
 - Projeção é cenário, não previsão: rotule assim e só projete quando houver série mensal.
@@ -36,7 +36,7 @@ Visual: fundo #f4f5f8; azul #2f5faa; cinza #b9c2d6; dourado #c28a2d; navy #1b3a6
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png`, `trademarkiq-logo-fundo-escuro.png`, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Não recolora, não redesenhe, não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png`, `trademarkiq-logo-fundo-escuro.png`, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Não recolora, não redesenhe, não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`.
 3. Cite TrademarkIQ (trademarkiq.com.br) com a data da consulta em toda página.
 4. Não explique como os números são calculados nem cite fontes internas.

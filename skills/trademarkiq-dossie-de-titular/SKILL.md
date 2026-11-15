@@ -13,16 +13,16 @@ Nome ou CNPJ do titular; a finalidade (prospecção, concorrência, aquisição,
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-1. `buscar_marcas` com o titular: as marcas, por situação e classe. Pagine até cobrir tudo ou diga quantas ficaram de fora. `detalhes_marca` nas principais (especificação, vigência, procurador, despachos) e `obter_logo` para as figurativas que forem destaque.
-2. `patentes_empresa` (por CNPJ ou nome), com `detalhes_patente` nas relevantes; `desenhos_titular` para desenhos industriais.
-3. `buscar_processos_pi` e `processo_pi`: ações judiciais em que o titular é parte; `estatisticas_juris` quando ajudar a dar contexto.
-4. Exterior: `analise_internacional` com o nome das marcas principais nos países de interesse e `WO` para registros de Madri; `relacoes_internacionais` para os escritórios estrangeiros ligados.
-5. `presenca_digital` para os domínios das marcas principais.
-6. Contexto de mercado, se pedido: `consultar_indice_tiq` e `ranking_tiq` no setor do titular.
+1. `search_trademarks` com o titular: as marcas, por situação e classe. Pagine até cobrir tudo ou diga quantas ficaram de fora. `trademark_details` nas principais (especificação, vigência, procurador, despachos) e `get_trademark_logo` para as figurativas que forem destaque.
+2. `company_patents` (por CNPJ ou nome), com `patent_details` nas relevantes; `designs_by_holder` para desenhos industriais.
+3. `search_ip_cases` e `ip_case`: ações judiciais em que o titular é parte; `case_law_statistics` quando ajudar a dar contexto.
+4. Exterior: `international_analysis` com o nome das marcas principais nos países de interesse e `WO` para registros de Madri; `international_relations` para os escritórios estrangeiros ligados.
+5. `digital_presence` para os domínios das marcas principais.
+6. Contexto de mercado, se pedido: `query_tiq_index` e `tiq_ranking` no setor do titular.
 
 Nomes de titular variam na base (razão social, abreviações, grafias antigas). Busque as variações e diga quais foram consideradas a mesma pessoa e por quê (CNPJ igual, ou nome idêntico).
 
-Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_e_legislacao` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
+Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_and_law` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
 
 ## 3. Formato (PDF, 3 páginas)
 
@@ -36,7 +36,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.

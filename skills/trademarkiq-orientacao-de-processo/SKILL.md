@@ -13,16 +13,16 @@ O número do processo (ou a marca e o titular, para localizá-lo); o que o usuá
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-1. `detalhes_marca` com o número: situação, datas, classe, especificação, titular, procurador e a sequência de despachos, com a data da RPI de cada um. Se só houver o nome, `buscar_marcas` primeiro.
-2. `rpi_edicoes`, se for preciso confirmar a data da edição que publicou o despacho: é dela que o prazo conta.
-3. `manual_e_legislacao`, sempre, em três passos:
+1. `trademark_details` com o número: situação, datas, classe, especificação, titular, procurador e a sequência de despachos, com a data da RPI de cada um. Se só houver o nome, `search_trademarks` primeiro.
+2. `rpi_issues`, se for preciso confirmar a data da edição que publicou o despacho: é dela que o prazo conta.
+3. `manual_and_law`, sempre, em três passos:
    - o despacho: "despachos aplicáveis <nome do despacho>" (indeferimento, exigência, sobrestamento, deferimento, arquivamento);
    - a medida cabível: "recurso", "oposição", "manifestação oposição", "cumprimento de exigência", "processo administrativo de nulidade", "caducidade", "prorrogação", "restauração", "desistência";
-   - os artigos que o trecho do manual citar, pelo parâmetro `artigo`.
-4. Indeferimento por marca anterior: `detalhes_marca` na anterioridade citada (situação e vigência; marca extinta ou a vencer muda a estratégia) e `analisar_colidencia` para a força da colidência.
-5. `jurisprudencia_pi` quando a tese depender de entendimento dos tribunais, com 1 a 3 decisões.
+   - os artigos que o trecho do manual citar, pelo parâmetro `article`.
+4. Indeferimento por marca anterior: `trademark_details` na anterioridade citada (situação e vigência; marca extinta ou a vencer muda a estratégia) e `analyze_collision` para a força da colidência.
+5. `ip_case_law` quando a tese depender de entendimento dos tribunais, com 1 a 3 decisões.
 
-Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_e_legislacao` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
+Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_and_law` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
 
 ## 3. Formato (texto, ou PDF de 1 a 2 páginas se pedirem)
 
@@ -37,7 +37,7 @@ No PDF, use o visual das outras skills do TrademarkIQ: páginas de 828 x 1170 px
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.

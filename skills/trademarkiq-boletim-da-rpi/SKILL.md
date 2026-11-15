@@ -13,15 +13,15 @@ Qual edição (padrão: a mais recente); se o boletim é só da carteira do usu�
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-1. `rpi_edicoes`: número e data da edição. Nunca presuma a data.
-2. `rpi_resumo`: volumes da edição por tipo de despacho e os procuradores com mais publicações.
-3. `rpi_despachos`: os despachos da edição, filtrados por tipo, classe ou titular.
-4. Carteira do usuário: `eventos_portfolio` (o que foi publicado para as marcas dele), `colidencias_ultima_rpi` (pedidos de terceiros que colidem) e `criticos_portfolio` (prazos que a edição abriu). Para um processo específico, `detalhes_marca`.
-5. Conta de escritório ou de empresa: `carteira_conflitos` e `carteira_ameacas`.
+1. `rpi_issues`: número e data da edição. Nunca presuma a data.
+2. `rpi_summary`: volumes da edição por tipo de despacho e os procuradores com mais publicações.
+3. `rpi_dispatches`: os despachos da edição, filtrados por tipo, classe ou titular.
+4. Carteira do usuário: `portfolio_events` (o que foi publicado para as marcas dele), `latest_rpi_collisions` (pedidos de terceiros que colidem) e `portfolio_critical` (prazos que a edição abriu). Para um processo específico, `trademark_details`.
+5. Conta de escritório ou de empresa: `account_conflicts` e `account_threats`.
 
-Para cada tipo de despacho que aparecer no boletim, chame `manual_e_legislacao` (por exemplo "despachos aplicáveis indeferimento", "exigência prazo", "publicação para oposição", "sobrestamento") e descreva o que o despacho significa e o que cabe fazer com as palavras do manual.
+Para cada tipo de despacho que aparecer no boletim, chame `manual_and_law` (por exemplo "despachos aplicáveis indeferimento", "exigência prazo", "publicação para oposição", "sobrestamento") e descreva o que o despacho significa e o que cabe fazer com as palavras do manual.
 
-Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_e_legislacao` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
+Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_and_law` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
 
 ## 3. Formato (PDF, 2 páginas, ou texto para e-mail)
 
@@ -35,14 +35,14 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.
 5. Uma ferramenta que responde que a área não se aplica à conta, que o plano não a inclui ou que a cota do dia acabou não é falta de dados: omita a seção e diga ao usuário, fora do relatório, o que ficou de fora e por quê.
 6. Não explique como as análises são calculadas nem cite fontes internas.
 7. Rodapé em todas as páginas: "Fonte: TrademarkIQ (trademarkiq.com.br). Consulta em <data>.", o aviso de que o material usa dados públicos e não é parecer jurídico nem garantia de resultado, e o número da página.
-8. Toda data-limite é calculada a partir da data da edição devolvida por `rpi_edicoes` e do prazo que o trecho do manual ou da lei trouxer; mostre a conta ("60 dias a partir de dd/mm/aaaa"). Não some prazos de memória.
+8. Toda data-limite é calculada a partir da data da edição devolvida por `rpi_issues` e do prazo que o trecho do manual ou da lei trouxer; mostre a conta ("60 dias a partir de dd/mm/aaaa"). Não some prazos de memória.
 9. Se a carteira do usuário não teve publicações na edição, diga isso em uma linha; não preencha a página com marcas de terceiros.
 
 ## 5. Construção

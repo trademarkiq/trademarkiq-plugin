@@ -13,14 +13,14 @@ As duas marcas (número do processo de cada uma, ou o nome novo e as classes); d
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-1. `detalhes_marca` nas duas: apresentação (nominativa, mista, figurativa), classe, especificação completa, datas de depósito e de concessão, situação, titular e despachos. `obter_logo` quando houver elemento figurativo.
-2. `analisar_colidencia` com o nome e as classes: o grau de semelhança e o risco que a ferramenta devolve.
-3. `buscar_marcas` com o elemento comum, na classe e nas afins: quantas marcas de titulares diferentes convivem com esse termo. É o dado que sustenta ou derruba a tese de termo diluído.
-4. `manual_e_legislacao`: os critérios do exame ("análise do requisito de disponibilidade", "colidência entre sinais", "afinidade mercadológica", "convivência entre marcas", "sinal descritivo de uso comum", "marca de alto renome") e os artigos (124, 129 e os da medida em vista).
-5. `jurisprudencia_pi` com os termos da tese (por exemplo "termo evocativo", "trade dress", "convivência", "marca fraca"): 2 a 4 decisões, citadas por tribunal, classe, número, relator e data.
-6. `buscar_processos_pi` com as partes: se já há litígio entre elas.
+1. `trademark_details` nas duas: apresentação (nominativa, mista, figurativa), classe, especificação completa, datas de depósito e de concessão, situação, titular e despachos. `get_trademark_logo` quando houver elemento figurativo.
+2. `analyze_collision` com o nome e as classes: o grau de semelhança e o risco que a ferramenta devolve.
+3. `search_trademarks` com o elemento comum, na classe e nas afins: quantas marcas de titulares diferentes convivem com esse termo. É o dado que sustenta ou derruba a tese de termo diluído.
+4. `manual_and_law`: os critérios do exame ("análise do requisito de disponibilidade", "colidência entre sinais", "afinidade mercadológica", "convivência entre marcas", "sinal descritivo de uso comum", "marca de alto renome") e os artigos (124, 129 e os da medida em vista).
+5. `ip_case_law` com os termos da tese (por exemplo "termo evocativo", "trade dress", "convivência", "marca fraca"): 2 a 4 decisões, citadas por tribunal, classe, número, relator e data.
+6. `search_ip_cases` com as partes: se já há litígio entre elas.
 
-Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_e_legislacao` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
+Fundamento: antes de explicar um procedimento, um prazo, um motivo de recusa ou de recomendar uma medida (oposição, manifestação, recurso, nulidade administrativa, caducidade, prorrogação, cessão), chame `manual_and_law` com palavras-chave curtas ("oposição prazo", "recurso indeferimento", "caducidade", "prorrogação") ou com o número do artigo. Escreva o prazo e a regra como vêm no trecho devolvido e cite o item do Manual de Marcas e o artigo da Lei 9.279/1996. Não afirme prazo, valor, requisito ou número de artigo de memória. Se a ferramenta não trouxer o ponto, diga que ele deve ser conferido no Manual de Marcas do INPI.
 
 ## 3. Formato (PDF, 3 páginas, ou texto)
 
@@ -34,7 +34,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.
@@ -42,7 +42,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 6. Não explique como as análises são calculadas nem cite fontes internas.
 7. Rodapé em todas as páginas: "Fonte: TrademarkIQ (trademarkiq.com.br). Consulta em <data>.", o aviso de que o material usa dados públicos e não é parecer jurídico nem garantia de resultado, e o número da página.
 8. Apresente os argumentos dos dois lados. Uma análise que só lista o que favorece o usuário não serve para decidir.
-9. Decisão judicial só entra se veio de `jurisprudencia_pi` ou `processo_pi`, citada com os dados devolvidos. Não cite precedente de memória e não resuma além do que a ementa diz.
+9. Decisão judicial só entra se veio de `ip_case_law` ou `ip_case`, citada com os dados devolvidos. Não cite precedente de memória e não resuma além do que a ementa diz.
 10. O grau de risco é o que a ferramenta devolve; a leitura das teses é qualitativa e o material diz isso. Não prometa resultado.
 
 ## 5. Construção

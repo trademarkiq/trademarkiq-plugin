@@ -13,16 +13,16 @@ O período (padrão: últimos 90 dias); se o painel é para os sócios (tudo) ou
 
 ## 2. Dados: sempre pelas ferramentas do TrademarkIQ
 
-Comece por `minha_conta`: ela diz se as ferramentas de CRM estão disponíveis para a conta.
+Comece por `my_account`: ela diz se as ferramentas de CRM estão disponíveis para a conta.
 
 Negócio (CRM):
-1. `crm_resumo`: indicadores do período, comparação com o período anterior, receita por mês e por frente, origem do trabalho, metas.
-2. `crm_funil`: etapas, velocidade por etapa e motivos de perda.
-3. `crm_servicos`: desempenho por tipo de serviço (em negociação, ganhos, conversão, receita, ticket, ciclo, recorrente).
-4. `crm_equipe`: desempenho por pessoa, ranking do mês e metas.
-5. `crm_oportunidades`: clientes da carteira no INPI sem contato recente, renovações em 12 meses sem negócio aberto e clientes cujos depósitos novos saem por outro representante.
+1. `crm_summary`: indicadores do período, comparação com o período anterior, receita por mês e por frente, origem do trabalho, metas.
+2. `crm_funnel`: etapas, velocidade por etapa e motivos de perda.
+3. `crm_services`: desempenho por tipo de serviço (em negociação, ganhos, conversão, receita, ticket, ciclo, recorrente).
+4. `crm_team`: desempenho por pessoa, ranking do mês e metas.
+5. `crm_opportunities`: clientes da carteira no INPI sem contato recente, renovações em 12 meses sem negócio aberto e clientes cujos depósitos novos saem por outro representante.
 
-Carteira (INPI): `carteira_clientes` (quem sustenta a carteira e como cada relação se move), `carteira_financeiro`, `carteira_historico`, `carteira_representantes` e `vencimentos_portfolio`.
+Carteira (INPI): `account_clients` (quem sustenta a carteira e como cada relação se move), `account_financials`, `account_history`, `account_representatives` e `portfolio_deadlines`.
 
 Se o CRM não estiver ligado, monte o painel só com a carteira e diga, fora do relatório, que a parte comercial depende da ligação do CRM à conta.
 
@@ -40,7 +40,7 @@ Visual: páginas de 828 x 1170 px; fundo #f4f5f8; cartões brancos com borda #e1
 
 ## 4. Regras
 
-1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `logo_trademarkiq`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
+1. Logotipo: use sempre o logotipo oficial, nunca um desenho próprio nem o nome em texto. Com esta skill instalada, os arquivos estão em `assets/` (`trademarkiq-logo-fundo-claro.png` para fundo branco ou claro, `trademarkiq-logo-fundo-escuro.png` para fundo navy ou escuro, `trademarkiq-icone.png`); copie-os para o diretório de trabalho, porque o ambiente de código não tem rede. Sem a skill, chame `trademarkiq_logo`. Mantenha a proporção, não recolora e não peça o logotipo ao usuário.
 2. Endereço: o site é sempre `https://trademarkiq.com.br`. Use só os links que as ferramentas devolvem e cite o número de cada processo.
 3. Só entra no relatório o que veio de uma ferramenta. Se um dado não veio, escreva que não está disponível; não estime nem complete de memória.
 4. Contagens: todo número de destaque tem de bater com as linhas das tabelas. Se a ferramenta devolveu uma página de um total maior, diga quantos itens existem e quantos estão listados.
