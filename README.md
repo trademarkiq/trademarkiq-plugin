@@ -23,7 +23,8 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **Patentes e desenhos industriais**: busca, ficha completa, reivindicações e a carteira de qualquer titular, no Brasil e no exterior.
 - **Sua carteira, inteira**: na conta de Empresa ou de escritório, representantes, clientes, histórico, financeiro, desenhos, contratos, software, conflitos, ameaças, cobertura internacional e processos judiciais, cada um com a sua franquia por plano. Cada conta vê só o que lhe está atribuído.
 - **Registro guiado no TradeLink**: conduz o pedido de marca de um cliente etapa por etapa (dados, classes, anterioridade, viabilidade e relatório) e devolve o link do portal, o PIN, o link de verificação e o QR; o caso fica gravado no seu TradeLink.
-- **Leitura por padrão**: das 62 ferramentas, 61 apenas consultam; só o registro guiado grava, e apenas casos no TradeLink da sua conta, a seu pedido; se você pedir, ele também envia ao seu cliente o e-mail com o link do portal e o PIN.
+- **Leitura por padrão**: das 64 ferramentas, 62 apenas consultam. Duas gravam, sempre a seu pedido: o registro guiado, que grava apenas casos no TradeLink da sua conta e, se você pedir, envia ao seu cliente o e-mail com o link do portal e o PIN; e o recado à equipe, que abre um chamado na Assistência da sua conta com o texto que você confirmar.
+- **Fale com a equipe sem sair da conversa**: dúvida, problema, sugestão ou interesse em um plano para escritório ou empresa; a equipe responde por e-mail.
 
 ### O que dá para perguntar
 
@@ -44,11 +45,12 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **Logotipo para relatórios:** `trademarkiq_logo` (logotipo oficial do TrademarkIQ, versões para fundo claro, fundo escuro e ícone)
 - **Guia de relatório:** `report_guide` (como montar o diagnóstico de marca para cliente ou o estudo de mercado: perguntas, ferramentas, formato e regras)
 - **Registro guiado (TradeLink):** `tradelink_guided_filing` (abre e conduz o caso no seu TradeLink; requer TradeLink no plano)
+- **Fale com a equipe:** `send_feedback` (envia o seu recado à equipe do TrademarkIQ e devolve o número do chamado; em qualquer plano, sem gastar franquia)
 - **Busca e registro:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
 - **Desenhos industriais:** `search_designs`, `design_details`, `designs_by_holder`
 - **Patentes:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (internacionais no plano Enterprise)
 - **Risco e viabilidade:** `analyze_collision`, `viability_diagnosis`
-- **Internacional:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `international_relations`
+- **Internacional:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `firm_profile`, `international_relations`
 - **Mercado e índice TIQ:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
 - **RPI:** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
 - **Judicial e jurisprudência:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`
@@ -76,7 +78,8 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Patents and industrial designs**: search, full record, claims and the portfolio of any holder, in Brazil and abroad.
 - **Your whole portfolio**: on a Company or firm account, representatives, clients, history, financial, designs, contracts, software, conflicts, threats, international coverage and court cases, each with its own daily allowance per plan. Each account sees only what is assigned to it.
 - **Guided filing in TradeLink**: runs a client's trademark filing step by step (applicant data, classes, prior trademarks, viability and report) and returns the client portal link, the PIN, the verification link and the QR code; the case is saved in your TradeLink.
-- **Read by default**: of the 62 tools, 61 only query data; only the guided filing writes, and only cases in your own TradeLink, at your request; if you ask, it also e-mails your client the portal link and the PIN.
+- **Read by default**: of the 64 tools, 62 only query data. Two write, always at your request: the guided filing, which writes only cases in your own TradeLink and, if you ask, e-mails your client the portal link and the PIN; and the message to the team, which opens a support ticket in your account with the text you confirm.
+- **Talk to the team without leaving the conversation**: a question, a problem, a suggestion or interest in a plan for a firm or a company; the team replies by e-mail.
 
 ### What you can ask
 
@@ -97,11 +100,12 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Logo for reports:** `trademarkiq_logo` (official TrademarkIQ logo, light-background, dark-background and icon versions)
 - **Report guide:** `report_guide` (how to build the trademark diagnosis for a client or the market study: questions, tools, layout and rules)
 - **Guided filing (TradeLink):** `tradelink_guided_filing` (opens and runs the case in your TradeLink; requires TradeLink in the plan)
+- **Talk to the team:** `send_feedback` (sends your message to the TrademarkIQ team and returns the ticket number; on any plan, without using your allowance)
 - **Search and registration:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
 - **Industrial designs:** `search_designs`, `design_details`, `designs_by_holder`
 - **Patents:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (international ones on the Enterprise plan)
 - **Risk and viability:** `analyze_collision`, `viability_diagnosis`
-- **International:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `international_relations`
+- **International:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `firm_profile`, `international_relations`
 - **Market and TIQ index:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
 - **Gazette (RPI):** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
 - **Court cases and case law:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`

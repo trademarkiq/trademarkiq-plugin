@@ -49,7 +49,9 @@ Em seguida responda o que for possível com conhecimento geral, deixando claro q
 | Mercado, setor, país | `query_tiq_index`, `tiq_ranking`, `market_report`, `market_by_country`, `brazil_filing_origin`, `attorney_ranking`, `international_relations` |
 | Processos e decisões | `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law` |
 | A carteira do usuário | `my_portfolio`, `portfolio_summary`, `portfolio_deadlines`, `portfolio_critical`, `latest_rpi_collisions` e as ferramentas `account_*` |
+| Como está um escritório (o do usuário, um concorrente, um correspondente no exterior) | `firm_profile` |
 | O negócio do escritório | `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities` |
+| Falar com a equipe do TrademarkIQ (dúvida, problema, sugestão, contratação) | `send_feedback`, só depois de o usuário confirmar o texto |
 | Conduzir o pedido de marca de um cliente | `tradelink_guided_filing` |
 
 Fluxo mais comum: descrição do negócio em `classify_activity`; com o nome, `analyze_collision` ou `viability_diagnosis` nas classes encontradas; `search_trademarks` para mostrar as anterioridades concretas; se houver interesse fora do Brasil, `international_analysis`.
