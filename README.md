@@ -1,7 +1,7 @@
 # TrademarkIQ Plugin
 
-**Inteligência de marcas do Brasil e do mundo, direto no seu assistente de IA.**
-**Trademark intelligence for Brazil and the world, right inside your AI assistant.**
+**Inteligência global de marcas e propriedade intelectual, direto no seu assistente de IA.**
+**Global trademark and intellectual property intelligence, right inside your AI assistant.**
 
 Conector **oficial** do TrademarkIQ, mantido por Ricardo Vinhas, responsável pelo [TrademarkIQ](https://trademarkiq.com.br). / **Official** TrademarkIQ connector, maintained by Ricardo Vinhas, who is responsible for [TrademarkIQ](https://trademarkiq.com.br).
 
@@ -15,6 +15,7 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 
 ### Por que é diferente
 
+- **Relatórios prontos, não dados soltos**: as análises voltam como relatório TrademarkIQ, com conclusão, tabelas, figuras das marcas e dos desenhos, link para abrir no navegador e PDF, no idioma da sua conta (português, inglês ou espanhol).
 - **Base completa do INPI**, com busca fonética e atualização a cada RPI.
 - **Base internacional**: Américas, Europa e os registros de Madri, com marcas parecidas, mercado de cada país, mês a mês, e a data até a qual os dados de cada país estão atualizados.
 - **Brasil e exterior conectados**: pedidos de estrangeiros no INPI por país de origem e por via de depósito, e quais escritórios brasileiros trabalham com quais escritórios estrangeiros.
@@ -23,7 +24,7 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **Patentes e desenhos industriais**: busca, ficha completa, reivindicações e a carteira de qualquer titular, no Brasil e no exterior.
 - **Sua carteira, inteira**: na conta de Empresa ou de escritório, representantes, clientes, histórico, financeiro, desenhos, contratos, software, conflitos, ameaças, cobertura internacional e processos judiciais, cada um com a sua franquia por plano. Cada conta vê só o que lhe está atribuído.
 - **Registro guiado no TradeLink**: conduz o pedido de marca de um cliente etapa por etapa (dados, classes, anterioridade, viabilidade e relatório) e devolve o link do portal, o PIN, o link de verificação e o QR; o caso fica gravado no seu TradeLink.
-- **Leitura por padrão**: das 64 ferramentas, 62 apenas consultam. Duas gravam, sempre a seu pedido: o registro guiado, que grava apenas casos no TradeLink da sua conta e, se você pedir, envia ao seu cliente o e-mail com o link do portal e o PIN; e o recado à equipe, que abre um chamado na Assistência da sua conta com o texto que você confirmar.
+- **Leitura por padrão**: das 67 ferramentas, 65 apenas consultam. Duas gravam, sempre a seu pedido: o registro guiado, que grava apenas casos no TradeLink da sua conta e, se você pedir, envia ao seu cliente o e-mail com o link do portal e o PIN; e o recado à equipe, que abre um chamado na Assistência da sua conta com o texto que você confirmar.
 - **Fale com a equipe sem sair da conversa**: dúvida, problema, sugestão ou interesse em um plano para escritório ou empresa; a equipe responde por e-mail.
 
 ### O que dá para perguntar
@@ -49,7 +50,9 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **Busca e registro:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
 - **Desenhos industriais:** `search_designs`, `design_details`, `designs_by_holder`
 - **Patentes:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (internacionais no plano Enterprise)
-- **Risco e viabilidade:** `analyze_collision`, `viability_diagnosis`
+- **Risco e viabilidade:** `analyze_collision`, `viability_diagnosis`, `screen_names` (triagem de vários nomes em vários países de uma vez)
+- **Titulares:** `holder_trademarks` (relatório das marcas de uma empresa)
+- **Enquadramento jurídico:** `legal_brief` (o assistente escreve a análise e o TrademarkIQ monta o documento com os dados dos processos)
 - **Internacional:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `firm_profile`, `international_relations`
 - **Mercado e índice TIQ:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
 - **RPI:** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
@@ -70,6 +73,7 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 
 ### Why it is different
 
+- **Finished reports, not loose data**: the analyses come back as a TrademarkIQ report, with a conclusion, tables, the images of the marks and designs, a link to open in the browser and a PDF, in the language of your account (English, Portuguese or Spanish).
 - **The complete INPI database**, with phonetic search, refreshed with every gazette issue.
 - **An international database**: the Americas, Europe and the Madrid System registers, with similar marks, each country's market month by month, and the date up to which each country's data is current.
 - **Brazil and abroad, connected**: foreign filings at INPI by country of origin and filing route, and which Brazilian firms work with which foreign firms.
@@ -78,7 +82,7 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Patents and industrial designs**: search, full record, claims and the portfolio of any holder, in Brazil and abroad.
 - **Your whole portfolio**: on a Company or firm account, representatives, clients, history, financial, designs, contracts, software, conflicts, threats, international coverage and court cases, each with its own daily allowance per plan. Each account sees only what is assigned to it.
 - **Guided filing in TradeLink**: runs a client's trademark filing step by step (applicant data, classes, prior trademarks, viability and report) and returns the client portal link, the PIN, the verification link and the QR code; the case is saved in your TradeLink.
-- **Read by default**: of the 64 tools, 62 only query data. Two write, always at your request: the guided filing, which writes only cases in your own TradeLink and, if you ask, e-mails your client the portal link and the PIN; and the message to the team, which opens a support ticket in your account with the text you confirm.
+- **Read by default**: of the 67 tools, 65 only query data. Two write, always at your request: the guided filing, which writes only cases in your own TradeLink and, if you ask, e-mails your client the portal link and the PIN; and the message to the team, which opens a support ticket in your account with the text you confirm.
 - **Talk to the team without leaving the conversation**: a question, a problem, a suggestion or interest in a plan for a firm or a company; the team replies by e-mail.
 
 ### What you can ask
@@ -104,7 +108,9 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Search and registration:** `search_trademarks`, `trademark_details`, `get_trademark_logo`, `classify_activity`, `nice_classes`, `digital_presence`, `manual_and_law`
 - **Industrial designs:** `search_designs`, `design_details`, `designs_by_holder`
 - **Patents:** `search_patents`, `patent_details`, `patent_text`, `company_patents`, `search_patents_international`, `patent_international` (international ones on the Enterprise plan)
-- **Risk and viability:** `analyze_collision`, `viability_diagnosis`
+- **Risk and viability:** `analyze_collision`, `viability_diagnosis`, `screen_names` (several names across several countries at once)
+- **Owners:** `holder_trademarks` (report of the trademarks of a company)
+- **Legal brief:** `legal_brief` (the assistant writes the analysis and TrademarkIQ assembles the document with the data of the cases)
 - **International:** `international_analysis`, `market_by_country`, `data_freshness_by_country`, `brazil_filing_origin`, `attorney_ranking`, `firm_profile`, `international_relations`
 - **Market and TIQ index:** `query_tiq_index`, `dimension_values`, `tiq_ranking`, `market_report`
 - **Gazette (RPI):** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
