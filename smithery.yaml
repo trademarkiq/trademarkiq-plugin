@@ -1,0 +1,6 @@
+# TrademarkIQ is a remote MCP server hosted by TrademarkIQ. Nothing in this repository is built or run:
+# clients connect straight to the URL below over streamable HTTP and sign in with OAuth.
+type: url
+url: https://mcp.trademarkiq.com.br
+transport: streamable-http
+auth: oauth
