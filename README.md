@@ -1,7 +1,7 @@
 # TrademarkIQ Plugin
 
-**Inteligência global de marcas e propriedade intelectual, direto no seu assistente de IA.**
-**Global trademark and intellectual property intelligence, right inside your AI assistant.**
+**Inteligência de marcas no seu agente de IA, do Brasil para o mundo e do mundo para o Brasil.**
+**Trademark intelligence for companies and IP firms working across Brazil and global markets.**
 
 Conector **oficial** do TrademarkIQ, mantido por Ricardo Vinhas, responsável pelo [TrademarkIQ](https://trademarkiq.com.br). / **Official** TrademarkIQ connector, maintained by Ricardo Vinhas, who is responsible for [TrademarkIQ](https://trademarkiq.com.br).
 
@@ -11,7 +11,7 @@ Conector **oficial** do TrademarkIQ, mantido por Ricardo Vinhas, responsável pe
 
 ## Português
 
-O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atualizada a cada Revista da Propriedade Industrial (RPI), e uma base internacional com dados de marcas de muitos países. Este plugin liga as duas ao seu assistente via MCP: você pergunta em linguagem natural e recebe números de processo, situação, titulares, datas e links para as fontes oficiais.
+A TrademarkIQ ajuda empresas e escritórios de PI a comparar registros de marcas no Brasil e no exterior. Consulte pedidos no INPI e publicações da RPI para clientes estrangeiros ou pesquise nomes em outros mercados para empresas brasileiras. A cobertura e a atualização variam por fonte. O conector MCP leva esses dados ao seu agente de IA.
 
 ### Por que é diferente
 
@@ -24,7 +24,7 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **Patentes e desenhos industriais**: busca, ficha completa, reivindicações e a carteira de qualquer titular, no Brasil e no exterior.
 - **Sua carteira, inteira**: na conta de Empresa ou de escritório, representantes, clientes, histórico, financeiro, desenhos, contratos, software, conflitos, ameaças, cobertura internacional e processos judiciais, cada um com a sua franquia por plano. Cada conta vê só o que lhe está atribuído.
 - **Registro guiado no TradeLink**: conduz o pedido de marca de um cliente etapa por etapa (dados, classes, anterioridade, viabilidade e relatório) e devolve o link do portal, o PIN, o link de verificação e o QR; o caso fica gravado no seu TradeLink.
-- **Leitura por padrão**: das 67 ferramentas, 65 apenas consultam. Duas gravam, sempre a seu pedido: o registro guiado, que grava apenas casos no TradeLink da sua conta e, se você pedir, envia ao seu cliente o e-mail com o link do portal e o PIN; e o recado à equipe, que abre um chamado na Assistência da sua conta com o texto que você confirmar.
+- 76 ferramentas, 71 de leitura. Cinco ferramentas podem gravar a seu pedido. O TradeLink salva casos de registro guiado e pode enviar e-mail ao cliente se solicitado. O envio de feedback abre um chamado. Três ferramentas do CRM registram atividades, atualizam negócios ou criam propostas após confirmação da prévia.
 - **Fale com a equipe sem sair da conversa**: dúvida, problema, sugestão ou interesse em um plano para escritório ou empresa; a equipe responde por e-mail.
 
 ### O que dá para perguntar
@@ -58,7 +58,7 @@ O [TrademarkIQ](https://trademarkiq.com.br) reúne a base completa do INPI, atua
 - **RPI:** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
 - **Judicial e jurisprudência:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`
 - **Carteira de Empresa e escritório (a carteira inteira):** `account_representatives`, `account_clients`, `account_history`, `account_financials`, `account_designs`, `account_contracts`, `account_software`, `account_conflicts`, `account_threats`, `account_international`, `account_litigation`
-- **Negócio do escritório (CRM ligado à conta):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`
+- **Negócio do escritório (CRM ligado à conta):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`, `crm_find_deals`, `crm_deal`, `crm_deals_at_risk`, `crm_meeting_prep`, `crm_followup_context`, `crm_weekly_report`, `crm_log_activity`, `crm_update_deal`, `crm_build_proposal`
 - **Carteira da conta conectada:** `my_portfolio`, `portfolio_summary`, `portfolio_events`, `portfolio_critical`, `portfolio_deadlines`, `latest_rpi_collisions`, `portfolio_disputes`
 
 ### Aviso
@@ -69,7 +69,7 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 
 ## English
 
-[TrademarkIQ](https://trademarkiq.com.br) combines the complete database of the Brazilian Patent and Trademark Office (INPI), updated with every issue of the official gazette (RPI), with an international trademark database covering many countries. This plugin connects both to your AI assistant through MCP: ask in plain language and get application numbers, status, owners, dates and links to the official sources.
+TrademarkIQ helps companies and IP firms compare trademark records in Brazil and abroad. Check Brazilian INPI filings and weekly gazette updates for foreign clients, or screen names in overseas markets for Brazilian businesses. Coverage and update dates vary by source. The MCP connector brings these records into your AI agent.
 
 ### Why it is different
 
@@ -82,7 +82,7 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Patents and industrial designs**: search, full record, claims and the portfolio of any holder, in Brazil and abroad.
 - **Your whole portfolio**: on a Company or firm account, representatives, clients, history, financial, designs, contracts, software, conflicts, threats, international coverage and court cases, each with its own daily allowance per plan. Each account sees only what is assigned to it.
 - **Guided filing in TradeLink**: runs a client's trademark filing step by step (applicant data, classes, prior trademarks, viability and report) and returns the client portal link, the PIN, the verification link and the QR code; the case is saved in your TradeLink.
-- **Read by default**: of the 67 tools, 65 only query data. Two write, always at your request: the guided filing, which writes only cases in your own TradeLink and, if you ask, e-mails your client the portal link and the PIN; and the message to the team, which opens a support ticket in your account with the text you confirm.
+- 76 tools, 71 read-only. Five tools can write at your request. TradeLink saves guided filing cases and can email the client on request. Feedback opens a support ticket. Three CRM tools log activities, update deals or create proposals after you confirm a preview.
 - **Talk to the team without leaving the conversation**: a question, a problem, a suggestion or interest in a plan for a firm or a company; the team replies by e-mail.
 
 ### What you can ask
@@ -116,7 +116,7 @@ As análises são de risco, com base em dados públicos, e não constituem parec
 - **Gazette (RPI):** `rpi_issues`, `rpi_summary`, `rpi_dispatches`
 - **Court cases and case law:** `search_ip_cases`, `ip_case`, `case_law_statistics`, `ip_case_law`
 - **Company and firm portfolio (the whole portfolio):** `account_representatives`, `account_clients`, `account_history`, `account_financials`, `account_designs`, `account_contracts`, `account_software`, `account_conflicts`, `account_threats`, `account_international`, `account_litigation`
-- **Firm business (CRM linked to the account):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`
+- **Firm business (CRM linked to the account):** `crm_summary`, `crm_funnel`, `crm_services`, `crm_team`, `crm_opportunities`, `crm_find_deals`, `crm_deal`, `crm_deals_at_risk`, `crm_meeting_prep`, `crm_followup_context`, `crm_weekly_report`, `crm_log_activity`, `crm_update_deal`, `crm_build_proposal`
 - **Connected account's portfolio:** `my_portfolio`, `portfolio_summary`, `portfolio_events`, `portfolio_critical`, `portfolio_deadlines`, `latest_rpi_collisions`, `portfolio_disputes`
 
 Tool names are in Portuguese; the assistant answers in your language.
